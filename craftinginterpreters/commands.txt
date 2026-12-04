@@ -1,0 +1,95 @@
+5. The commands you'll use most often
+Task	Windows PowerShell	Ubuntu / WSL
+See current directory	Get-Location			pwd
+List files		ls	        		ls
+Change directory	cd folder			cd folder
+Compile clox		gcc -o clox.exe *.c		gcc -o clox *.c
+Start REPL		.\clox.exe			./clox
+Create file		New-Item test.lox -ItemType File	touch test.lox
+Open file in VS Code	code test.lox			code test.lox
+View file contents	Get-Content test.lox		cat test.lox
+Run file		.\clox.exe test.lox		./clox test.lox
+Stop a running program	Ctrl + C			Ctrl + C
+
+
+compile only ./clox -c test.lox
+run only ./clox -r test.lox
+
+rustc main.rs      # compiles; produces main (Linux/Mac) or main.exe (Windows)
+./main             # run on Linux/Mac
+.\main.exe         # run on Windows PowerShell
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+pub fn reverse(&mut self) {
+    let mut prev: Option<Box<Node<T>>> = None;
+    let mut current = self.head.take();
+
+    while let Some(mut node) = current {
+        current = node.next.take(); // detach the rest of the list
+        node.next = prev;           // point this node backwards
+        prev = Some(node);          // this node becomes the new "previous"
+    }
+
+    self.head = prev;
+}

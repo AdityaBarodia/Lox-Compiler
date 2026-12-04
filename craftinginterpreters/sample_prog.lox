@@ -1,0 +1,13 @@
+var c1;
+var c2;
+fun makeCounter(){
+  var x = 0;
+  fun add(a){
+    x=x+a;
+  }
+  return add;
+}
+c1= makeCounter();
+c2= makeCounter();
+c1(2);
+c3(3);

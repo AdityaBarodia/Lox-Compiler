@@ -1,0 +1,13 @@
+fun makeCounter() {
+var x = -1;
+fun incr() {
+x = x + 1;
+print x;
+}
+incr();
+return incr;
+}
+var c1 = makeCounter();
+c1();
+var c2 = makeCounter();
+c2();
